@@ -35,3 +35,6 @@ ORDER BY year;
 
 ## Ferramentas
 PostgreSQL, SQL, Power BI (medidas em DAX)
+
+## Arquivo do dashboard
+O arquivo `.pbix` está neste repositório. Ele usa uma conexão com PostgreSQL local; para atualizar os dados, é preciso recriar a tabela `receitas_tributarias` e importar o CSV da fonte.
