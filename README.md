@@ -1,7 +1,6 @@
 # Carga tributária do Brasil (1990-2024)
 
-![Dashboard](dashboard-carga-tributaria.png)
-
+![Dashboard](dashboard-carga-tributaria.png.jpeg)
 ## Pergunta
 Como a carga tributária do Brasil evoluiu e de onde ela vem?
 
